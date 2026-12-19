@@ -1,0 +1,684 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Drone Strike — Tactical air assault for iOS &amp; Android</title>
+  <meta name="description" content="Fly one combat drone across ten fortified zones. 100 levels, 10 bosses, 10 drones. Plays offline, no ads, optional Gem packs.">
+  <link rel="canonical" href="https://octabytes-studio.github.io/drone-strike/">
+  <meta name="theme-color" content="#26231F">
+  <meta name="color-scheme" content="light">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Drone Strike">
+  <meta property="og:title" content="Drone Strike — Tactical air assault for iOS &amp; Android">
+  <meta property="og:description" content="Fly one combat drone across ten fortified zones. 100 levels, 10 bosses, 10 drones. Plays offline, no ads, optional Gem packs.">
+  <meta property="og:url" content="https://octabytes-studio.github.io/drone-strike/">
+  <meta property="og:image" content="https://octabytes-studio.github.io/drone-strike/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Drone Strike key art: the wordmark, gameplay phone and Finch drone over a trench map.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Drone Strike — Tactical air assault for iOS &amp; Android">
+  <meta name="twitter:description" content="Fly one combat drone across ten fortified zones. 100 levels, 10 bosses, 10 drones. Plays offline, no ads, optional Gem packs.">
+  <meta name="twitter:image" content="https://octabytes-studio.github.io/drone-strike/assets/img/og-image.png">
+  <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="assets/img/favicon-16.png" sizes="16x16" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon-180.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preload" href="assets/fonts/big-shoulders-stencil-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/rubik-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>document.documentElement.classList.remove("no-js");document.documentElement.classList.add("js");</script>
+  <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "VideoGame",
+      "name": "Drone Strike",
+      "alternateName": "Drone Strike — Tactical Air Assault",
+      "description": "A portrait vertical-scrolling tactical drone shooter. Fly ten fortified zones across 100 levels, break ten multi-phase bosses, unlock ten drones and play offline with no ads.",
+      "url": "https://octabytes-studio.github.io/drone-strike/",
+      "image": "https://octabytes-studio.github.io/drone-strike/assets/img/og-image.png",
+      "operatingSystem": "iOS 15+, Android 8.0+",
+      "applicationCategory": "GameApplication",
+      "genre": ["Action", "Arcade", "Shooter"],
+      "gamePlatform": ["iOS", "Android"],
+      "inLanguage": "en",
+      "softwareVersion": "1.0.0",
+      "publisher": {
+        "@type": "Organization",
+        "name": "OctaBytes",
+        "email": "octabytes.studio@gmail.com"
+      }
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <svg class="svg-defs" aria-hidden="true" focusable="false">
+    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M20 6L9 17l-5-5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M4 12h16M14 6l6 6-6 6"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 7l8 6 8-6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 5h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="18.3" r="1.1" fill="currentColor"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.3v13.4c0 .8.9 1.3 1.6.9l10.2-6.7c.6-.4.6-1.3 0-1.7L9.6 4.4C8.9 4 8 4.5 8 5.3z"/></symbol>
+    <symbol id="i-crosshair" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 2v4M12 18v4M2 12h4M18 12h4"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2V6zM9 4v14M15 6v14"/></symbol>
+    <symbol id="i-crown" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 8l4.5 3.5L12 5l4.5 6.5L21 8l-2 11H5L3 8zM6.5 16h11"/></symbol>
+    <symbol id="i-drone" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="4.5" cy="4.5" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="19.5" cy="4.5" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="4.5" cy="19.5" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="19.5" cy="19.5" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" d="M6.3 6.3l3.4 3.4M17.7 6.3l-3.4 3.4M6.3 17.7l3.4-3.4M17.7 17.7l-3.4-3.4"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3l9 5-9 5-9-5 9-5zM3 13l9 5 9-5M3 17l9 5 9-5"/></symbol>
+    <symbol id="i-offline" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M3 8c3-3 6.5-4 9-4s6 1 9 4M6.5 11.5c2-2 3.8-2.5 5.5-2.5s3.5.5 5.5 2.5M10 15c1.2-.9 2.5-1 4 0M4 4l16 16"/><circle cx="12" cy="19" r="1" fill="currentColor"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9L12 2.6z"/></symbol>
+    <symbol id="i-gem" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M7 4h10l4 5-9 12L3 9l4-5zM3 9h18M9 4l-2 5 5 12 5-12-2-5"/></symbol>
+    <symbol id="i-coin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M9 7V4h6v3M6.5 7l1 14h9l1-14M10 11v6M14 11v6"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M8 10V7a4 4 0 0 1 8 0v3"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M12 11v6"/><circle cx="12" cy="7.5" r="1.3" fill="currentColor"/></symbol>
+    <symbol id="i-reset" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M4 12a8 8 0 1 0 2.3-5.7M4 4v5h5"/></symbol>
+    <symbol id="i-accessibility" viewBox="0 0 24 24"><circle cx="12" cy="4.2" r="1.8" fill="currentColor"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 8.5h14M12 8.5v5m0 0l-3.5 6M12 13.5l3.5 6"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3l9.5 17h-19L12 3zM12 9v5"/><circle cx="12" cy="17" r="1.1" fill="currentColor"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M10 13a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7L11.5 6M14 11a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7L12.5 18"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3l7 3v5c0 4.4-2.9 8.2-7 10-4.1-1.8-7-5.6-7-10V6l7-3z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4"/></symbol>
+    <symbol id="i-ban" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M5.6 5.6l12.8 12.8"/></symbol>
+    <symbol id="i-cloud" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 18h10a4 4 0 0 0 .7-7.9A6 6 0 0 0 6.2 9.2 4.5 4.5 0 0 0 7 18z"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Drone Strike home">
+        <img src="assets/img/icon-192.png" alt="" width="40" height="40">
+        <span class="brand-text">
+          <span class="brand-name">Drone Strike</span>
+          <span class="brand-sub">Tactical Air Assault</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#game">The game</a>
+        <a href="#screens">Screens</a>
+        <a href="#zones">Zones</a>
+        <a href="#fleet">Fleet</a>
+        <a href="#faq">FAQ</a>
+        <a href="contact.html">Support</a>
+      </nav>
+      <a class="header-cta" href="#coming-soon"><span class="header-cta-dot" aria-hidden="true"></span> Coming soon</a>
+      <details class="mobile-menu">
+        <summary><span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span> Menu</summary>
+        <nav class="menu-panel" aria-label="Mobile navigation">
+          <a href="#game">The game</a>
+          <a href="#screens">Screens</a>
+          <a href="#zones">Zones</a>
+          <a href="#fleet">Fleet</a>
+          <a href="#faq">FAQ</a>
+          <a href="contact.html">Support</a>
+          <a class="menu-cta" href="#coming-soon">Coming soon</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Portrait tactical air assault · iOS &amp; Android</p>
+          <h1 id="hero-title"><span class="hero-word">Drone Strike</span><span class="hero-sub">Tactical Air Assault</span></h1>
+          <p class="hero-lede">One drone against ten fortified zones. Fly with your left thumb, aim and fire with your right — read every telegraph, break each zone's war machine, then rebuild your bird for the next sortie.</p>
+          <div class="store-row" aria-label="Store availability">
+            <div class="store-btn is-soon" role="group" aria-label="Drone Strike for iPhone and iPad — coming soon">
+              <svg aria-hidden="true"><use href="#i-phone"></use></svg>
+              <span><span class="store-kicker">iPhone &amp; iPad</span><span class="store-name">App Store <span class="soon-tag">Soon</span></span></span>
+            </div>
+            <div class="store-btn is-soon" role="group" aria-label="Drone Strike for Android — coming soon">
+              <svg aria-hidden="true"><use href="#i-play"></use></svg>
+              <span><span class="store-kicker">Android</span><span class="store-name">Google Play <span class="soon-tag">Soon</span></span></span>
+            </div>
+          </div>
+          <p class="store-note">Pre-release. Store links will appear here when Drone Strike ships — no dead links, no placeholder listings.</p>
+          <ul class="trust-line">
+            <li><svg aria-hidden="true"><use href="#i-check"></use></svg> 100 levels · 10 zones</li>
+            <li><svg aria-hidden="true"><use href="#i-check"></use></svg> Plays offline</li>
+            <li><svg aria-hidden="true"><use href="#i-check"></use></svg> No ads · optional Gem packs</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-label="Drone Strike gameplay on Trench Line in a phone frame">
+          <div class="hero-ring" aria-hidden="true"></div>
+          <span class="sprite hero-sprite" aria-hidden="true"></span>
+          <div class="hero-phone">
+            <img src="assets/img/screenshots/shot-gameplay.webp" width="540" height="1169" alt="Drone Strike gameplay on Trench Line: the Finch drone fights a tank and infantry inside a telegraphed range ring, with the joystick at bottom left and the Fire stick at bottom right." fetchpriority="high">
+          </div>
+          <div class="hero-chip chip-a"><img src="assets/img/gem.png" alt="" width="22" height="22"><span><b>10</b> drones</span></div>
+          <div class="hero-chip chip-b"><span><b>100</b> levels</span></div>
+          <div class="hero-chip chip-c"><span><b>10</b> bosses</span></div>
+        </div>
+      </div>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>100 levels</span><i>◆</i><span>10 fortified zones</span><i>◆</i><span>10 multi-phase bosses</span><i>◆</i><span>10 drones · 10 abilities</span><i>◆</i><span>37 achievements</span><i>◆</i><span>Plays offline</span><i>◆</i><span>No ads</span><i>◆</i>
+        </div>
+        <div class="marquee-track">
+          <span>100 levels</span><i>◆</i><span>10 fortified zones</span><i>◆</i><span>10 multi-phase bosses</span><i>◆</i><span>10 drones · 10 abilities</span><i>◆</i><span>37 achievements</span><i>◆</i><span>Plays offline</span><i>◆</i><span>No ads</span><i>◆</i>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" id="game" aria-labelledby="game-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">The game</p>
+          <h2 class="section-title" id="game-title">One drone. Ten zones. Everything is shooting up.</h2>
+          <p class="section-lead">Drone Strike is a portrait, vertical-scrolling tactical shooter built for short sorties. Read the battlefield, hold the trigger line, and push through ten fortified zones — from trench networks to an orbital launch complex.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card reveal">
+            <span class="icon-plate icon-plate--amber" aria-hidden="true"><svg><use href="#i-crosshair"></use></svg></span>
+            <h3>Two thumbs, clear jobs</h3>
+            <p>Left stick flies, right stick aims and holds Fire. Aim Assist, sensitivity, Swap sides, joystick size and crosshair style are all adjustable in Settings.</p>
+          </article>
+          <article class="feature-card reveal" style="--delay: 60ms">
+            <span class="icon-plate icon-plate--teal" aria-hidden="true"><svg><use href="#i-map"></use></svg></span>
+            <h3>100 levels across 10 zones</h3>
+            <p>Each zone runs ten levels, from Trench Line to the Orbital Launch Complex. Clear the tenth level to break the zone's boss and open the next terrain.</p>
+          </article>
+          <article class="feature-card reveal" style="--delay: 120ms">
+            <span class="icon-plate icon-plate--coral" aria-hidden="true"><svg><use href="#i-crown"></use></svg></span>
+            <h3>10 bosses, three phases</h3>
+            <p>Every zone ends in a multi-phase war machine with its own attack patterns and locked arena. Watch the boss bar, read the warnings and grab the Repair Kit drop.</p>
+          </article>
+          <article class="feature-card reveal">
+            <span class="icon-plate icon-plate--gem" aria-hidden="true"><svg><use href="#i-drone"></use></svg></span>
+            <h3>10 drones, 10 abilities</h3>
+            <p>Unlock Dart, Gemini, Bulwark, Quiver, Shade, Valkyrie, Hornet, Aegis-X and Phantom. Every drone brings its own weapon, passive trait and ability to the fight.</p>
+          </article>
+          <article class="feature-card reveal" style="--delay: 60ms">
+            <span class="icon-plate icon-plate--amber" aria-hidden="true"><svg><use href="#i-layers"></use></svg></span>
+            <h3>Five upgrade tracks, eight tiers</h3>
+            <p>Spend Coins and Gems in the Workshop on damage, fire rate, hull, speed and special. Six cosmetic skins per drone change the look — never the hitbox or stats.</p>
+          </article>
+          <article class="feature-card reveal" style="--delay: 120ms">
+            <span class="icon-plate icon-plate--teal" aria-hidden="true"><svg><use href="#i-offline"></use></svg></span>
+            <h3>Offline-first, sync when ready</h3>
+            <p>Levels play fully offline. Finished runs queue locally and sync when you reconnect. No ads, no energy timers, no random drops — every run is yours to read and beat.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="how" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">How a sortie runs</p>
+          <h2 class="section-title" id="how-title">Fly. Aim. Break the war machine.</h2>
+          <p class="section-lead">Levels take roughly 1.5–3 minutes. Nothing attacks without a telegraph, and every shot is yours to place. The short Training Flight teaches each control and pays 200 Coins once; replay it any time from Settings.</p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card reveal">
+            <span class="step-num" aria-hidden="true">01</span>
+            <h3>Fly the lane</h3>
+            <p>Push forward with the left stick. The camera follows your drone; units, emplacements and side entries come into view as you advance up the map.</p>
+          </article>
+          <article class="step-card reveal" style="--delay: 70ms">
+            <span class="step-num" aria-hidden="true">02</span>
+            <h3>Aim and hold Fire</h3>
+            <p>Drag the Fire stick to sweep your crosshair with optional Aim Assist, then hold to fire. Bullets stop at the range ring — get closer for heavy targets.</p>
+          </article>
+          <article class="step-card reveal" style="--delay: 140ms">
+            <span class="step-num" aria-hidden="true">03</span>
+            <h3>Read the warnings</h3>
+            <p>Dashed lines, lanes and arcs show where attacks will land. Shoot down what you can, dodge the rest, clear each wave and finish the zone boss.</p>
+          </article>
+        </div>
+
+        <div class="boss-callout reveal">
+          <div>
+            <h3>Every zone has a war machine at the end.</h3>
+            <p>Ten bosses — from the Earthmover to the Aegis Sovereign — lock the arena, change attacks across three phases and drop a Repair Kit when a phase breaks. Learn the pattern, keep moving, hit back.</p>
+          </div>
+          <div class="boss-stage" aria-hidden="true">
+            <span class="sprite boss-sprite"></span>
+          </div>
+        </div>
+
+        <div class="stat-strip reveal" aria-label="Drone Strike at a glance" style="margin-top: 26px">
+          <div class="stat"><b data-count="100">100</b><span>Levels</span></div>
+          <div class="stat"><b data-count="10">10</b><span>Zones</span></div>
+          <div class="stat"><b data-count="10">10</b><span>Bosses</span></div>
+          <div class="stat"><b data-count="10">10</b><span>Drones</span></div>
+          <div class="stat"><b data-count="37">37</b><span>Achievements</span></div>
+          <div class="stat"><b data-count="23">23</b><span>Enemy types</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" id="screens" aria-labelledby="screens-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">Screens</p>
+          <h2 class="section-title" id="screens-title">A look inside the cockpit.</h2>
+          <p class="section-lead">Nine screens rendered from the current 390 × 844 design reference. Drone Strike is pre-release, so the shipping build may differ slightly.</p>
+        </div>
+
+        <div class="screen-grid" role="group" aria-label="Drone Strike screens; scroll horizontally on small screens" tabindex="0">
+          <figure class="shot reveal">
+            <div class="shot-frame">
+              <img src="assets/img/screenshots/shot-gameplay.webp" width="540" height="1169" loading="lazy" decoding="async" alt="Gameplay on Trench Line: Finch fires at a tank and dug-in infantry, with dashed range and telegraph rings, health and score HUD, ability button, joystick and Fire controls.">
+            </div>
+            <figcaption>
+              <span class="shot-meta"><strong>Fly, aim, hold Fire</strong><span class="shot-id">SCR-006</span></span>
+              <span class="shot-desc">Trench Line gameplay: read the range ring, bank around cover and track targets with the Fire stick.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot reveal" style="--delay: 60ms">
+            <div class="shot-frame">
+              <img src="assets/img/screenshots/shot-boss.webp" width="540" height="1169" loading="lazy" decoding="async" alt="Boss fight against the Earthmover on Trench Line: boss health bar across the top, attack telegraphs and the Finch drone dodging bursts.">
+            </div>
+            <figcaption>
+              <span class="shot-meta"><strong>Break the Earthmover</strong><span class="shot-id">SCR-006</span></span>
+              <span class="shot-desc">Every zone ends in an arena boss with its own health bar and three attack phases.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot reveal" style="--delay: 120ms">
+            <div class="shot-frame">
+              <img src="assets/img/screenshots/shot-campaign.webp" width="540" height="1169" loading="lazy" decoding="async" alt="Campaign map listing Trench Line as secured, Military Base in progress, and Desert Outpost and further zones locked, with stars and boss counts at the top.">
+            </div>
+            <figcaption>
+              <span class="shot-meta"><strong>Ten zones on one map</strong><span class="shot-id">SCR-004</span></span>
+              <span class="shot-desc">Campaign tracks secured and in-progress zones, star totals and boss progress.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot reveal">
+            <div class="shot-frame">
+              <img src="assets/img/screenshots/shot-workshop.webp" width="540" height="1169" loading="lazy" decoding="async" alt="Workshop upgrade screen for Finch showing damage, fire rate, hull, speed and special tracks with tier pips, stat changes and Coin or Gem prices.">
+            </div>
+            <figcaption>
+              <span class="shot-meta"><strong>Upgrade the loadout</strong><span class="shot-id">SCR-010</span></span>
+              <span class="shot-desc">Five tracks through eight tiers; upper tiers switch from Coins to Gems.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot reveal" style="--delay: 60ms">
+            <div class="shot-frame">
+              <img src="assets/img/screenshots/shot-drones.webp" width="540" height="1169" loading="lazy" decoding="async" alt="Workshop drones tab with Finch equipped, Dart available to equip, and Gemini and Bulwark ready to buy with Gems; more drones below the fold.">
+            </div>
+            <figcaption>
+              <span class="shot-meta"><strong>Choose your drone</strong><span class="shot-id">SCR-011</span></span>
+              <span class="shot-desc">The Workshop roster shows owned and locked drones with their roles and Gem prices.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot reveal" style="--delay: 120ms">
+            <div class="shot-frame">
+              <img src="assets/img/screenshots/shot-marketplace.webp" width="540" height="1169" loading="lazy" decoding="async" alt="Marketplace with featured one-time offers Starter Bundle for 120 Gems and Tactical Supply Drop for 650 Gems, plus Gem Pouch, Gem Bag, Gem Satchel and Gem Crate packs priced in dollars.">
+            </div>
+            <figcaption>
+              <span class="shot-meta"><strong>Optional Gem packs</strong><span class="shot-id">SCR-022</span></span>
+              <span class="shot-desc">Marketplace lists Gem packs and two one-time bundles. No ads, no subscriptions.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot reveal">
+            <div class="shot-frame">
+              <img src="assets/img/screenshots/shot-achievements.webp" width="540" height="1169" loading="lazy" decoding="async" alt="Achievements screen showing 12 of 31 unlocked with Flawless Takedown, Thousand Down and Star Collector entries, progress bars and Coin or Gem rewards.">
+            </div>
+            <figcaption>
+              <span class="shot-meta"><strong>Chase 37 achievements</strong><span class="shot-id">SCR-016</span></span>
+              <span class="shot-desc">Milestones for flawless bosses, net cutting, stars, kills and upgrades pay Coins and Gems.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot reveal" style="--delay: 60ms">
+            <div class="shot-frame">
+              <img src="assets/img/screenshots/shot-victory.webp" width="540" height="1169" loading="lazy" decoding="async" alt="Mission Complete victory screen with three stars, clear and kill share criteria, Coins collected, first clear reward, score and Next Level, Replay and Hangar buttons.">
+            </div>
+            <figcaption>
+              <span class="shot-meta"><strong>Three stars per level</strong><span class="shot-id">SCR-008</span></span>
+              <span class="shot-desc">Victory breaks down stars, kill share, hull and score; replay to chase a new best.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot reveal" style="--delay: 120ms">
+            <div class="shot-frame">
+              <img src="assets/img/screenshots/shot-hangar.webp" width="540" height="1169" loading="lazy" decoding="async" alt="Hangar command deck with the Finch drone on a striped platform, Coin and Gem balances, Campaign, Workshop and Arsenal buttons, and a Deploy button for level L02-03.">
+            </div>
+            <figcaption>
+              <span class="shot-meta"><strong>Tactical Command Deck</strong><span class="shot-id">SCR-003</span></span>
+              <span class="shot-desc">The Hangar shows your pilot, wallet, active drone and next deployment.</span>
+            </figcaption>
+          </figure>
+        </div>
+        <p class="swipe-hint" aria-hidden="true">Swipe to browse the screens →</p>
+        <p class="section-note">These are renders from the pre-release design reference used to build the game, not device captures. Numbers, copy and layouts in the shipping build may change before launch.</p>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="zones" aria-labelledby="zones-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">The campaign</p>
+          <h2 class="section-title" id="zones-title">Ten fortified zones. Ten bosses.</h2>
+          <p class="section-lead">Every zone has ten levels and ends with a boss. Clear it to unlock the next terrain — and plan for a new palette of enemies, tougher armor and faster fire.</p>
+        </div>
+
+        <div class="zone-grid">
+          <article class="zone-card reveal">
+            <div class="zone-media"><img src="assets/img/terrain/trench-line.webp" width="640" height="1385" loading="lazy" decoding="async" alt="Top-down Trench Line terrain with earthworks, shell craters and zig-zag trenches."><span class="zone-index">TER-01</span></div>
+            <div class="zone-body"><h3>Trench Line</h3><p class="zone-boss">Boss · <b>Earthmover</b></p></div>
+          </article>
+          <article class="zone-card reveal" style="--delay: 40ms">
+            <div class="zone-media"><img src="assets/img/terrain/military-base.webp" width="640" height="1385" loading="lazy" decoding="async" alt="Top-down Military Base terrain with concrete pads, a road and a helipad."><span class="zone-index">TER-02</span></div>
+            <div class="zone-body"><h3>Military Base</h3><p class="zone-boss">Boss · <b>Citadel</b></p></div>
+          </article>
+          <article class="zone-card reveal" style="--delay: 80ms">
+            <div class="zone-media"><img src="assets/img/terrain/desert-outpost.webp" width="640" height="1385" loading="lazy" decoding="async" alt="Top-down Desert Outpost terrain with sand, rocky ridges and a fenced compound."><span class="zone-index">TER-03</span></div>
+            <div class="zone-body"><h3>Desert Outpost</h3><p class="zone-boss">Boss · <b>Dune Colossus</b></p></div>
+          </article>
+          <article class="zone-card reveal" style="--delay: 120ms">
+            <div class="zone-media"><img src="assets/img/terrain/air-base.webp" width="640" height="1385" loading="lazy" decoding="async" alt="Top-down Air Base terrain with runways, hangars and taxiways."><span class="zone-index">TER-04</span></div>
+            <div class="zone-body"><h3>Air Base</h3><p class="zone-boss">Boss · <b>Stormcrow</b></p></div>
+          </article>
+          <article class="zone-card reveal" style="--delay: 160ms">
+            <div class="zone-media"><img src="assets/img/terrain/naval-harbor.webp" width="640" height="1385" loading="lazy" decoding="async" alt="Top-down Naval Harbor terrain with docks, cranes and dark water channels."><span class="zone-index">TER-05</span></div>
+            <div class="zone-body"><h3>Naval Harbor</h3><p class="zone-boss">Boss · <b>Iron Tide</b></p></div>
+          </article>
+          <article class="zone-card reveal">
+            <div class="zone-media"><img src="assets/img/terrain/arctic-radar.webp" width="640" height="1385" loading="lazy" decoding="async" alt="Top-down Arctic Radar Station terrain with snow, ice and a radar installation."><span class="zone-index">TER-06</span></div>
+            <div class="zone-body"><h3>Arctic Radar Station</h3><p class="zone-boss">Boss · <b>Aurora Array</b></p></div>
+          </article>
+          <article class="zone-card reveal" style="--delay: 40ms">
+            <div class="zone-media"><img src="assets/img/terrain/urban-warzone.webp" width="640" height="1385" loading="lazy" decoding="async" alt="Top-down Urban Warzone terrain with city blocks, roads and rubble."><span class="zone-index">TER-07</span></div>
+            <div class="zone-body"><h3>Urban Warzone</h3><p class="zone-boss">Boss · <b>Juggernaut</b></p></div>
+          </article>
+          <article class="zone-card reveal" style="--delay: 80ms">
+            <div class="zone-media"><img src="assets/img/terrain/jungle-stronghold.webp" width="640" height="1385" loading="lazy" decoding="async" alt="Top-down Jungle Stronghold terrain with dense green canopy and a river crossing."><span class="zone-index">TER-08</span></div>
+            <div class="zone-body"><h3>Jungle Stronghold</h3><p class="zone-boss">Boss · <b>Viper Nest</b></p></div>
+          </article>
+          <article class="zone-card reveal" style="--delay: 120ms">
+            <div class="zone-media"><img src="assets/img/terrain/mountain-fortress.webp" width="640" height="1385" loading="lazy" decoding="async" alt="Top-down Mountain Fortress terrain with steep rock, snow caps and a fortress road."><span class="zone-index">TER-09</span></div>
+            <div class="zone-body"><h3>Mountain Fortress</h3><p class="zone-boss">Boss · <b>Titan Battery</b></p></div>
+          </article>
+          <article class="zone-card reveal" style="--delay: 160ms">
+            <div class="zone-media"><img src="assets/img/terrain/orbital-complex.webp" width="640" height="1385" loading="lazy" decoding="async" alt="Top-down Orbital Launch Complex terrain with launch pads, gantries and service roads."><span class="zone-index">TER-10</span></div>
+            <div class="zone-body"><h3>Orbital Launch Complex</h3><p class="zone-boss">Boss · <b>Aegis Sovereign</b></p></div>
+          </article>
+        </div>
+        <p class="section-note">All ten zones and 100 levels are in the current data set. Enemy mix, armor, fire rate and Coin rates scale as you push deeper into the campaign.</p>
+      </div>
+    </section>
+
+    <section class="section section--paper" id="fleet" aria-labelledby="fleet-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">The fleet</p>
+          <h2 class="section-title" id="fleet-title">Ten drones. Ten ways to clear a zone.</h2>
+          <p class="section-lead">Start with Finch and build out the hangar. Every drone has its own projectile, passive trait and ability, plus five upgrade tracks through eight tiers. A newly unlocked drone arrives with its tracks already at its arrival tier.</p>
+        </div>
+
+        <div class="drone-grid">
+          <article class="drone-card reveal">
+            <img class="drone-sprite" src="assets/img/drones/finch.svg" width="86" height="86" loading="lazy" decoding="async" alt="Finch drone sprite">
+            <div class="drone-head"><h3>Finch</h3><span class="drone-code">PLR-01</span></div>
+            <p class="drone-role">All-round starter</p>
+            <span class="ability-pill">Shock Pulse</span>
+          </article>
+          <article class="drone-card reveal" style="--delay: 40ms">
+            <img class="drone-sprite" src="assets/img/drones/dart.svg" width="86" height="86" loading="lazy" decoding="async" alt="Dart drone sprite">
+            <div class="drone-head"><h3>Dart</h3><span class="drone-code">PLR-02</span></div>
+            <p class="drone-role">Fast scout</p>
+            <span class="ability-pill">Afterburner Dash</span>
+          </article>
+          <article class="drone-card reveal" style="--delay: 80ms">
+            <img class="drone-sprite" src="assets/img/drones/gemini.svg" width="86" height="86" loading="lazy" decoding="async" alt="Gemini drone sprite">
+            <div class="drone-head"><h3>Gemini</h3><span class="drone-code">PLR-03</span></div>
+            <p class="drone-role">Twin-gun bruiser</p>
+            <span class="ability-pill">Spread Storm</span>
+          </article>
+          <article class="drone-card reveal" style="--delay: 120ms">
+            <img class="drone-sprite" src="assets/img/drones/bulwark.svg" width="86" height="86" loading="lazy" decoding="async" alt="Bulwark drone sprite">
+            <div class="drone-head"><h3>Bulwark</h3><span class="drone-code">PLR-04</span></div>
+            <p class="drone-role">Heavy armor</p>
+            <span class="ability-pill">Bastion Shield</span>
+          </article>
+          <article class="drone-card reveal" style="--delay: 160ms">
+            <img class="drone-sprite" src="assets/img/drones/quiver.svg" width="86" height="86" loading="lazy" decoding="async" alt="Quiver drone sprite">
+            <div class="drone-head"><h3>Quiver</h3><span class="drone-code">PLR-05</span></div>
+            <p class="drone-role">Homing missiles</p>
+            <span class="ability-pill">Missile Salvo</span>
+          </article>
+          <article class="drone-card reveal">
+            <img class="drone-sprite" src="assets/img/drones/shade.svg" width="86" height="86" loading="lazy" decoding="async" alt="Shade drone sprite">
+            <div class="drone-head"><h3>Shade</h3><span class="drone-code">PLR-06</span></div>
+            <p class="drone-role">Stealth disruptor</p>
+            <span class="ability-pill">Ghost Protocol</span>
+          </article>
+          <article class="drone-card reveal" style="--delay: 40ms">
+            <img class="drone-sprite" src="assets/img/drones/valkyrie.svg" width="86" height="86" loading="lazy" decoding="async" alt="Valkyrie drone sprite">
+            <div class="drone-head"><h3>Valkyrie</h3><span class="drone-code">PLR-07</span></div>
+            <p class="drone-role">Railgun piercer</p>
+            <span class="ability-pill">Railgun Overdrive</span>
+          </article>
+          <article class="drone-card reveal" style="--delay: 80ms">
+            <img class="drone-sprite" src="assets/img/drones/hornet.svg" width="86" height="86" loading="lazy" decoding="async" alt="Hornet drone sprite">
+            <div class="drone-head"><h3>Hornet</h3><span class="drone-code">PLR-08</span></div>
+            <p class="drone-role">Tri-burst striker</p>
+            <span class="ability-pill">Napalm Barrage</span>
+          </article>
+          <article class="drone-card reveal" style="--delay: 120ms">
+            <img class="drone-sprite" src="assets/img/drones/aegis-x.svg" width="86" height="86" loading="lazy" decoding="async" alt="Aegis-X drone sprite">
+            <div class="drone-head"><h3>Aegis-X</h3><span class="drone-code">PLR-09</span></div>
+            <p class="drone-role">Chain-arc tank</p>
+            <span class="ability-pill">EMP Aegis Dome</span>
+          </article>
+          <article class="drone-card reveal" style="--delay: 160ms">
+            <img class="drone-sprite" src="assets/img/drones/phantom.svg" width="86" height="86" loading="lazy" decoding="async" alt="Phantom drone sprite">
+            <div class="drone-head"><h3>Phantom</h3><span class="drone-code">PLR-10</span></div>
+            <p class="drone-role">Phase decoys</p>
+            <span class="ability-pill">Phase Strike</span>
+          </article>
+        </div>
+
+        <div class="loadout-note reveal">
+          <span class="tag">Loadout</span>
+          <span><strong>Default + 6 skins per drone</strong> — 60 cosmetic skins in total, from Field Pattern to Solar Sovereign.</span>
+          <span class="tag">Cosmetic only</span>
+          <span class="tag">5 tracks × 8 tiers</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--sunken" id="fair" aria-labelledby="fair-title">
+      <div class="container">
+        <div class="fair-grid">
+          <div>
+            <div class="section-head reveal" style="margin-bottom: 0">
+              <p class="kicker">Fair play</p>
+              <h2 class="section-title" id="fair-title">No ads. No subscriptions. Optional Gem packs.</h2>
+              <p class="section-lead">Drone Strike is free to play. Coins drop from enemies, level clears, daily rewards and achievements; Gems come from first boss defeats, achievements and optional purchases. Every pack is a fixed bundle — no randomized paid rewards.</p>
+            </div>
+
+            <div class="fair-points">
+              <article class="fair-point reveal">
+                <span class="icon-plate icon-plate--amber" aria-hidden="true"><svg><use href="#i-ban"></use></svg></span>
+                <div>
+                  <h3>The game comes first</h3>
+                  <p>No advertising SDK, no ad formats, no subscriptions and no energy timers. Every level is playable without spending.</p>
+                </div>
+              </article>
+              <article class="fair-point reveal" style="--delay: 60ms">
+                <span class="icon-plate icon-plate--gem" aria-hidden="true"><svg><use href="#i-gem"></use></svg></span>
+                <div>
+                  <h3>Optional Gem packs</h3>
+                  <p>Eight store products, including two one-time starter bundles. Apple or Google handles the payment and shows the price in your local currency; our server verifies each receipt before crediting Gems.</p>
+                </div>
+              </article>
+              <article class="fair-point reveal" style="--delay: 120ms">
+                <span class="icon-plate icon-plate--teal" aria-hidden="true"><svg><use href="#i-cloud"></use></svg></span>
+                <div>
+                  <h3>Guest first, link later</h3>
+                  <p>Play immediately on an anonymous guest pilot. Link Google or Apple in Settings only when you want your progress on another phone.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="fair-visual reveal" style="--delay: 80ms">
+            <div class="market-phone">
+              <img src="assets/img/screenshots/shot-marketplace.webp" width="540" height="1169" loading="lazy" decoding="async" alt="Marketplace screen listing the Starter Bundle and Tactical Supply Drop one-time offers, plus Gem Pouch, Gem Bag, Gem Satchel, Gem Crate, Gem Chest and Gem Vault packs.">
+            </div>
+            <div class="mini-facts" aria-label="Marketplace facts">
+              <span class="pill-fact">8 Gem products</span>
+              <span class="pill-fact">2 one-time bundles</span>
+              <span class="pill-fact">No subscriptions</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="trust-cards">
+          <article class="trust-card reveal">
+            <h3>No advertising</h3>
+            <p>There is no ad SDK in the app and no App Tracking Transparency prompt. The privacy policy lists every processor and data category.</p>
+            <a href="privacy.html">Read the privacy policy <svg aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+          </article>
+          <article class="trust-card reveal" style="--delay: 60ms">
+            <h3>Your save, your choices</h3>
+            <p>Play offline and queue finished runs locally. Linked accounts sync through Supabase; production builds may use privacy-limited Firebase Analytics without your user ID or an ad ID.</p>
+            <a href="privacy.html#accounts">Accounts and cloud sync <svg aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+          </article>
+          <article class="trust-card reveal" style="--delay: 120ms">
+            <h3>Delete any time</h3>
+            <p>Settings → Delete account removes your pilot, progress, inventory and purchase ledger permanently. You can also request deletion from the web.</p>
+            <a href="delete-account.html">Delete your account <svg aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">Questions</p>
+          <h2 class="section-title" id="faq-title">The short answers.</h2>
+          <p class="section-lead">Still unsure? Email <a href="mailto:octabytes.studio@gmail.com">octabytes.studio@gmail.com</a> — a real inbox we read.</p>
+        </div>
+
+        <div class="faq">
+          <details>
+            <summary>When can I play Drone Strike? <span class="plus" aria-hidden="true"></span></summary>
+            <div class="faq-answer">
+              <p>Drone Strike is in pre-release and is not on the App Store or Google Play yet. The store buttons on this site will become real links once both listings are live. We will not point you at a dead listing or someone else's game.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Is it free? Are there ads? <span class="plus" aria-hidden="true"></span></summary>
+            <div class="faq-answer">
+              <p>Drone Strike is a free game with optional Gem packs: eight store products, including two one-time starter bundles. There are no ads, no ad SDK and no subscriptions. Prices are set by the App Store or Google Play and shown before you pay; there are no randomized paid rewards.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Does it work offline? <span class="plus" aria-hidden="true"></span></summary>
+            <div class="faq-answer">
+              <p>Yes. Levels, progress, Coins and achievements work without a connection, and finished runs queue on your device. Linking an account, cloud sync, store purchases and account deletion need a connection.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Do I need an account? <span class="plus" aria-hidden="true"></span></summary>
+            <div class="faq-answer">
+              <p>There is no sign-up form. The first time the game connects, it creates an anonymous guest pilot so your progress can sync. Link Google or Apple in Settings to carry that pilot to a new phone. Until you link, uninstalling the app or clearing its data can cut you off from a guest pilot.</p>
+            </div>
+          </details>
+          <details>
+            <summary>What data does Drone Strike collect? <span class="plus" aria-hidden="true"></span></summary>
+            <div class="faq-answer">
+              <p>A guest or linked account ID, the email your provider shares if you link Google or Apple, your game progress, inventory, currency and purchase records, and any support message you send. Production builds may use Firebase Analytics for gameplay events without your user ID or an advertising ID. There are no ads and we do not sell personal information. The <a href="privacy.html">privacy policy</a> lists every category, processor and retention period.</p>
+            </div>
+          </details>
+          <details>
+            <summary>How do I delete my account? <span class="plus" aria-hidden="true"></span></summary>
+            <div class="faq-answer">
+              <p>Open <strong>Settings → Delete account</strong>, type <code>DELETE</code> and confirm <strong>Delete forever</strong>. Deletion is permanent, requires a connection and removes your cloud pilot, progress, inventory and purchase ledger. If you cannot open the app, use the <a href="delete-account.html">web request steps</a>.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Which devices does it support, and can I adjust the controls? <span class="plus" aria-hidden="true"></span></summary>
+            <div class="faq-answer">
+              <p>Drone Strike is portrait-only for iPhone and iPad on iOS 15 or later and for Android devices on Android 8.0 or later. Settings include Aim sensitivity, Aim Assist, Swap sides, Joystick size, crosshair style, Haptics, Screen shake, Graphics quality and volume controls.</p>
+            </div>
+          </details>
+          <details>
+            <summary>How do I report a bug or ask a question? <span class="plus" aria-hidden="true"></span></summary>
+            <div class="faq-answer">
+              <p>Email <a href="mailto:octabytes.studio@gmail.com">octabytes.studio@gmail.com</a>. <strong>Settings → Support</strong> opens a pre-filled message with your app version and Player ID; add your device, OS version and what happened. See the <a href="contact.html">contact page</a> for privacy, deletion, security and accessibility contacts.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" id="coming-soon" aria-labelledby="cta-title">
+      <div class="container">
+        <img class="cta-icon" src="assets/img/icon-192.png" alt="" width="84" height="84" loading="lazy">
+        <p class="kicker">Coming soon</p>
+        <h2 id="cta-title">Ten zones. One drone. Your move.</h2>
+        <p class="cta-lede">Drone Strike is coming to iOS and Android. Store links will appear here when the listings go live.</p>
+        <div class="store-row" aria-label="Store availability">
+          <div class="store-btn is-soon" role="group" aria-label="Drone Strike for iPhone and iPad — coming soon">
+            <svg aria-hidden="true"><use href="#i-phone"></use></svg>
+            <span><span class="store-kicker">iPhone &amp; iPad</span><span class="store-name">App Store <span class="soon-tag">Soon</span></span></span>
+          </div>
+          <div class="store-btn is-soon" role="group" aria-label="Drone Strike for Android — coming soon">
+            <svg aria-hidden="true"><use href="#i-play"></use></svg>
+            <span><span class="store-kicker">Android</span><span class="store-name">Google Play <span class="soon-tag">Soon</span></span></span>
+          </div>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="mailto:octabytes.studio@gmail.com?subject=Drone%20Strike%20launch%20question">Ask about launch <svg aria-hidden="true"><use href="#i-mail"></use></svg></a>
+          <a class="btn btn-on-dark" href="contact.html">Contact the studio</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/img/icon-192.png" alt="" width="46" height="46" loading="lazy">
+          <div>
+            <strong>Drone Strike</strong>
+            <p>A portrait tactical air assault game from OctaBytes. One drone, ten fortified zones, no ads — play offline and link an account only if you want to sync.</p>
+          </div>
+        </div>
+        <nav class="footer-col" aria-label="Game links">
+          <h2>Game</h2>
+          <ul>
+            <li><a href="index.html#game">The game</a></li>
+            <li><a href="index.html#screens">Screens</a></li>
+            <li><a href="index.html#zones">Zones</a></li>
+            <li><a href="index.html#fleet">Fleet</a></li>
+            <li><a href="index.html#faq">FAQ</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Legal and support links">
+          <h2>Legal &amp; support</h2>
+          <ul>
+            <li><a href="privacy.html">Privacy policy</a></li>
+            <li><a href="terms.html">Terms of service</a></li>
+            <li><a href="delete-account.html">Delete your account</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="licenses.html">Licences &amp; credits</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 OctaBytes. Drone Strike and its art are original works. Screens are renders from the pre-release design reference.</p>
+        <p>Apple, App Store, Google Play and Android are trademarks of their respective owners. This site uses no cookies or analytics.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
